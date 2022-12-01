@@ -1,7 +1,3 @@
-Stuff that still needs to be done
-
-welp didn't get my essay done but here's the remaining stuff
-
 Home page
 - [ ] Fill in user avatars given actual group data instead of placeholders
 - [ ] Fill in restaurant info instead of placeholders
